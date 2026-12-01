@@ -1,2 +1,3 @@
 # project-template-gen
-CLI tool for generating project templates
+CLI tool for generating project templates (Rust)
+
